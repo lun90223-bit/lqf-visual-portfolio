@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<defs>
+<g id="paw" fill="#252525">
+<ellipse cx="14" cy="42" rx="11" ry="16" transform="rotate(-21 14 42)"/>
+<ellipse cx="34" cy="20" rx="12" ry="18" transform="rotate(-6 34 20)"/>
+<ellipse cx="67" cy="20" rx="12" ry="18" transform="rotate(6 67 20)"/>
+<ellipse cx="87" cy="42" rx="11" ry="16" transform="rotate(21 87 42)"/>
+<path d="M50 44c-13 0-17 14-27 23-13 13-4 26 9 26 7 0 12-3 18-3s11 3 18 3c13 0 22-13 9-26C67 58 63 44 50 44Z"/>
+</g>
+<pattern id="small" width="100" height="70" patternUnits="userSpaceOnUse"><use href="#paw" transform="translate(22 6) scale(.56)"/></pattern>
+<pattern id="medium" width="133.333" height="95" patternUnits="userSpaceOnUse"><use href="#paw" transform="translate(28 6) scale(.78)"/></pattern>
+<pattern id="large" width="200" height="137" patternUnits="userSpaceOnUse"><use href="#paw" transform="translate(42 7) scale(1.2)"/></pattern>
+<pattern id="offset" width="200" height="137" patternUnits="userSpaceOnUse" patternTransform="translate(100)"><use href="#paw" transform="translate(42 7) scale(1.2)"/></pattern>
+</defs>
+<rect y="105" width="800" height="70" fill="url(#small)" opacity=".056"/>
+<rect y="194" width="800" height="95" fill="url(#medium)" opacity=".099"/>
+<rect y="310" width="800" height="137" fill="url(#large)" opacity=".123"/>
+<rect y="452" width="800" height="137" fill="url(#offset)" opacity=".155"/>
+<rect y="605" width="800" height="95" fill="url(#medium)" opacity=".099"/>
+<rect y="723" width="800" height="70" fill="url(#small)" opacity=".056"/>
+</svg>
