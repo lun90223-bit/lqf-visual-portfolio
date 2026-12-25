@@ -8,7 +8,23 @@
     <title>LQF — Visual Design</title>
     <script type="module" crossorigin src="/lqf-visual-portfolio/assets/index-AH11xW1p.js"></script>
     <link rel="stylesheet" crossorigin href="/lqf-visual-portfolio/assets/index-Hkl21-lv.css">
-  <link rel="stylesheet" href="/lqf-visual-portfolio/images/music-cats.css?v=5465515"></head>
+  <link rel="stylesheet" href="/lqf-visual-portfolio/images/music-cats.css?v=5465515"><style>
+#music .music-panel::before {
+  background: linear-gradient(var(--card-bg) 0 100%) padding-box,
+              linear-gradient(#efaacd, #f6c6e2) border-box;
+}
+#music .music-panel::after {
+  background: linear-gradient(#e91e9a26 0 100%) padding-box;
+  mix-blend-mode: normal;
+}
+#music .music-panel > .edge-light { mix-blend-mode: normal; }
+#music .music-panel > .edge-light::before {
+  box-shadow: inset 0 0 0 1px rgb(233 30 154 / 20%),
+              0 0 6px rgb(233 30 154 / 12%),
+              0 0 18px 1px rgb(233 30 154 / 9%);
+}
+</style>
+</head>
   <body>
     <div id="root"></div>
   </body>
