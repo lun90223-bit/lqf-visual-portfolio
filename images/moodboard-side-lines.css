@@ -1,0 +1,6 @@
+#moodboard {
+  background-image: url("./moodboard-side-lines.png"), url("./moodboard-side-lines.png");
+  background-repeat: no-repeat;
+  background-position: left center, right bottom;
+  background-size: 50% 100%, 50% 96%;
+}
